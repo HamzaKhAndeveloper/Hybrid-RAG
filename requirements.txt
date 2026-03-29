@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langchain-chroma
+langchain-community
+chromadb
+tiktoken
+python-dotenv
+langgraph
+pydantic
